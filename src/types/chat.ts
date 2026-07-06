@@ -12,6 +12,7 @@ export interface ApiChatMessage {
 }
 
 export interface ChatCompletionRequest {
+  model : string
   messages: ApiChatMessage[]
 }
 

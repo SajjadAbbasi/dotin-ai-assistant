@@ -9,12 +9,14 @@ const USER_ID = import.meta.env.VITE_USER_ID ?? '123'
 
 export async function sendPrompt(prompt: string): Promise<string> {
   const body: ChatCompletionRequest = {
+    model : "assistance-model",
     messages: [
       {
         role: 'user',
         content: prompt,
       },
     ],
+    
   }
 
   const response = await fetch(API_URL, {
